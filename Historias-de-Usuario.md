@@ -1,4 +1,4 @@
-Quiero, Cómo, Para
+## Quiero, Cómo, Para
 
 1. Como jugador, quiero ver el título del juego ("Ahorcado") en la pantalla de carga para identificar el juego que estoy a punto de jugar.
 
@@ -28,7 +28,7 @@ Quiero, Cómo, Para
 
 
 
-Gherkin
+## Gherkin
 
 Funcionalidad: Cartel del Juego y Jugabilidad
 
