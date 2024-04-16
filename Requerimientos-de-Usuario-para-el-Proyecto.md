@@ -2,8 +2,8 @@ Se desea crear un juego similar al juego popular el Ahorcado, con la posibilidad
 
 Empieza con la pantalla de carga que tiene:
 
-Título del Juego ("Ahorcado")
-Animación de carga
+- Título del Juego ("Ahorcado")
+- Animación de carga
 Luego se pasa a la pantalla del Menú Principal, que otorgará el contexto al jugador (a modo de storyline) con un botón para proceder al juego como tal.
 Previo a proceder al juego se genera una pantalla donde el acusante tiene un input field del teclado para proveer la palabra a adivinar
 Dentro de la pantalla de juego, se halla un fondo de naturaleza estética, con un personaje dibujado en la horca, el cual puede cambiar de estado (Estado = vidas faltantes). Al principio, el personaje no tiene ninguna vida faltante y si tiene el máximo de vidas faltantes, termina el juego.
