@@ -31,7 +31,6 @@
 ## Gherkin
 
 
-Funcionalidad: Cartel del Juego y Jugabilidad
 
   Escenario: Mostrar Título del Juego en la Pantalla de Carga
 
