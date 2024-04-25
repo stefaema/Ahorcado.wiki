@@ -1,1 +1,1 @@
-Welcome to the Ahorcado wiki!
+Acá se encuentra todo lo relacionado al diseño e implementación del proyecto que complementa o direcciona al código fuente.
